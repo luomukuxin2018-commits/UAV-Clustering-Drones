@@ -1,0 +1,282 @@
+[
+  {
+    "N": 100,
+    "family": "uniform_rgg",
+    "target_degree": 8,
+    "radius": 652.4775264187999,
+    "achieved": 8.0
+  },
+  {
+    "N": 100,
+    "family": "uniform_rgg",
+    "target_degree": 12,
+    "radius": 837.2424092462559,
+    "achieved": 12.0
+  },
+  {
+    "N": 100,
+    "family": "corridor",
+    "target_degree": 8,
+    "radius": 769.9889859991497,
+    "achieved": 8.0
+  },
+  {
+    "N": 100,
+    "family": "corridor",
+    "target_degree": 12,
+    "radius": 1074.3491535850753,
+    "achieved": 11.996
+  },
+  {
+    "N": 100,
+    "family": "gradient",
+    "target_degree": 8,
+    "radius": 627.5420590640742,
+    "achieved": 7.996
+  },
+  {
+    "N": 100,
+    "family": "gradient",
+    "target_degree": 12,
+    "radius": 802.1975527291424,
+    "achieved": 12.000000000000002
+  },
+  {
+    "N": 100,
+    "family": "holes",
+    "target_degree": 8,
+    "radius": 615.031096958335,
+    "achieved": 7.996
+  },
+  {
+    "N": 100,
+    "family": "holes",
+    "target_degree": 12,
+    "radius": 815.3964984529957,
+    "achieved": 12.0
+  },
+  {
+    "N": 100,
+    "family": "gauss_clusters",
+    "target_degree": 8,
+    "radius": 474.0172474148249,
+    "achieved": 8.0
+  },
+  {
+    "N": 100,
+    "family": "gauss_clusters",
+    "target_degree": 12,
+    "radius": 587.3471552191788,
+    "achieved": 11.996
+  },
+  {
+    "N": 200,
+    "family": "uniform_rgg",
+    "target_degree": 8,
+    "radius": 631.0667975438264,
+    "achieved": 7.998
+  },
+  {
+    "N": 200,
+    "family": "uniform_rgg",
+    "target_degree": 12,
+    "radius": 800.597330353412,
+    "achieved": 12.0
+  },
+  {
+    "N": 200,
+    "family": "corridor",
+    "target_degree": 8,
+    "radius": 690.9558883638965,
+    "achieved": 7.997999999999999
+  },
+  {
+    "N": 200,
+    "family": "corridor",
+    "target_degree": 12,
+    "radius": 890.6352948917629,
+    "achieved": 12.0
+  },
+  {
+    "N": 200,
+    "family": "gradient",
+    "target_degree": 8,
+    "radius": 627.1442111141369,
+    "achieved": 7.998
+  },
+  {
+    "N": 200,
+    "family": "gradient",
+    "target_degree": 12,
+    "radius": 768.2032819891901,
+    "achieved": 12.0
+  },
+  {
+    "N": 200,
+    "family": "holes",
+    "target_degree": 8,
+    "radius": 606.9056478943821,
+    "achieved": 7.998
+  },
+  {
+    "N": 200,
+    "family": "holes",
+    "target_degree": 12,
+    "radius": 752.0775835091627,
+    "achieved": 12.000000000000002
+  },
+  {
+    "N": 200,
+    "family": "gauss_clusters",
+    "target_degree": 8,
+    "radius": 478.8321798794641,
+    "achieved": 8.0
+  },
+  {
+    "N": 200,
+    "family": "gauss_clusters",
+    "target_degree": 12,
+    "radius": 556.277128599686,
+    "achieved": 12.000000000000002
+  },
+  {
+    "N": 400,
+    "family": "uniform_rgg",
+    "target_degree": 8,
+    "radius": 631.8981070110777,
+    "achieved": 8.001
+  },
+  {
+    "N": 400,
+    "family": "uniform_rgg",
+    "target_degree": 12,
+    "radius": 775.7291428638276,
+    "achieved": 12.0
+  },
+  {
+    "N": 400,
+    "family": "corridor",
+    "target_degree": 8,
+    "radius": 662.5146756382012,
+    "achieved": 8.0
+  },
+  {
+    "N": 400,
+    "family": "corridor",
+    "target_degree": 12,
+    "radius": 837.4626975735581,
+    "achieved": 12.0
+  },
+  {
+    "N": 400,
+    "family": "gradient",
+    "target_degree": 8,
+    "radius": 604.0118582186693,
+    "achieved": 8.001
+  },
+  {
+    "N": 400,
+    "family": "gradient",
+    "target_degree": 12,
+    "radius": 758.6432115959423,
+    "achieved": 11.999
+  },
+  {
+    "N": 400,
+    "family": "holes",
+    "target_degree": 8,
+    "radius": 588.3393851968509,
+    "achieved": 8.0
+  },
+  {
+    "N": 400,
+    "family": "holes",
+    "target_degree": 12,
+    "radius": 723.1633567870282,
+    "achieved": 12.001000000000001
+  },
+  {
+    "N": 400,
+    "family": "gauss_clusters",
+    "target_degree": 8,
+    "radius": 368.2230281431488,
+    "achieved": 8.0
+  },
+  {
+    "N": 400,
+    "family": "gauss_clusters",
+    "target_degree": 12,
+    "radius": 485.1407372465635,
+    "achieved": 11.998999999999999
+  },
+  {
+    "N": 500,
+    "family": "uniform_rgg",
+    "target_degree": 8,
+    "radius": 628.5583008074773,
+    "achieved": 7.9992
+  },
+  {
+    "N": 500,
+    "family": "uniform_rgg",
+    "target_degree": 12,
+    "radius": 764.6031220609411,
+    "achieved": 11.999199999999998
+  },
+  {
+    "N": 500,
+    "family": "corridor",
+    "target_degree": 8,
+    "radius": 658.9814643814369,
+    "achieved": 8.0
+  },
+  {
+    "N": 500,
+    "family": "corridor",
+    "target_degree": 12,
+    "radius": 821.5230715618877,
+    "achieved": 11.999199999999998
+  },
+  {
+    "N": 500,
+    "family": "gradient",
+    "target_degree": 8,
+    "radius": 598.5192206045625,
+    "achieved": 8.0
+  },
+  {
+    "N": 500,
+    "family": "gradient",
+    "target_degree": 12,
+    "radius": 740.2106823577875,
+    "achieved": 11.9992
+  },
+  {
+    "N": 500,
+    "family": "holes",
+    "target_degree": 8,
+    "radius": 574.8259600569182,
+    "achieved": 7.9992
+  },
+  {
+    "N": 500,
+    "family": "holes",
+    "target_degree": 12,
+    "radius": 729.5432697208795,
+    "achieved": 12.0
+  },
+  {
+    "N": 500,
+    "family": "gauss_clusters",
+    "target_degree": 8,
+    "radius": 395.0312472275906,
+    "achieved": 8.0
+  },
+  {
+    "N": 500,
+    "family": "gauss_clusters",
+    "target_degree": 12,
+    "radius": 476.75453300382037,
+    "achieved": 12.000000000000002
+  }
+]

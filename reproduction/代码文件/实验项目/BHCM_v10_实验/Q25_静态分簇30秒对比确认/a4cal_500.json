@@ -1,0 +1,23 @@
+{
+  "created": "2026-10-26T22:18:05+08:00",
+  "N": 500,
+  "rule": "Q17 stage 1: median A4w units over non-ruled-out instances, rounded half up",
+  "median": 60.5,
+  "a4_attempts": 61,
+  "n_instances": 96,
+  "n_used": 96,
+  "cap_hit": 0,
+  "A0_delivered": 71,
+  "A4w_delivered": 90,
+  "units_quartiles": [
+    56.0,
+    60.5,
+    64.0
+  ],
+  "reference": {
+    "100": 162,
+    "200": 138,
+    "400": 80
+  },
+  "results_sha256": "85fa4291bc67917cded160699734bb812c0e78d81aea269f54d23514266d50f3"
+}

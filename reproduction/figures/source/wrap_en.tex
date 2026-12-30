@@ -1,0 +1,12 @@
+% Usage: pdflatex -jobname=fig<lab>_en "\def\FIG{fig<lab>}\input{wrap_en}"
+\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{newpxtext,newpxmath}
+\usepackage{tikz}
+\newcommand{\tx}[2]{#1}
+% tw: fixed text width in English (lines wrap), minimum width in Chinese (explicit line breaks only)
+\tikzset{tw/.style={text width=#1}}
+\input{common}
+\begin{document}
+\input{\FIG}
+\end{document}

@@ -1,0 +1,235 @@
+{
+ "status": "Q61 implementation; local checks only",
+ "start": {
+  "note": "Q38/Q36 start unchanged: r0.start (B3E+ count version), A1 = A2 = 200, T = median Q25 tree calls by N, m = 100",
+  "A1": 200,
+  "A2": 200,
+  "m": 100,
+  "T_ref": {
+   "100": 3160,
+   "200": 3949,
+   "400": 3573
+  }
+ },
+ "gamma": {
+  "M1": 4.0,
+  "M2": 0.0,
+  "M3": 0.0
+ },
+ "region_budget_s": 30.0,
+ "t_first": 1,
+ "seed_tag": "Q41",
+ "seed_rule": "controller seed = r0.seed_of(namespace, unit, 'Q41'); region seed = (seed + 7919 t + region index) mod 2147483647 (as Q38); start seed = r0.start's own (namespace, unit, 'R0'); the same in both arms",
+ "q12_constants": "Q12_确定口径复现/det_constants.json",
+ "arms": {
+  "W1Base": {
+   "controller": "multisite_q47w.run_q47",
+   "start": "GL",
+   "horizon": 10,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": "trig_rebuild",
+   "repair": "B",
+   "rule_g": true,
+   "w_scale": 1,
+   "zero_latency": false,
+   "T": {
+    "100": 3160,
+    "200": 3949,
+    "400": 3573
+   },
+   "region_budget": 30.0
+  },
+  "TRnf": {
+   "controller": "multisite_q47e.run_q47",
+   "start": "GL",
+   "horizon": 10,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": "trig_rebuild",
+   "repair": "B",
+   "rule_g": true,
+   "w_scale": 1,
+   "zero_latency": false,
+   "T": {
+    "100": 3160,
+    "200": 3949,
+    "400": 3573
+   },
+   "region_budget": 30.0,
+   "full_stage": false
+  },
+  "TRb10": {
+   "controller": "multisite_q47w.run_q47",
+   "start": "GL",
+   "horizon": 10,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": "trig_rebuild",
+   "repair": "B",
+   "rule_g": true,
+   "w_scale": 1,
+   "zero_latency": false,
+   "T": {
+    "100": 3160,
+    "200": 3949,
+    "400": 3573
+   },
+   "region_budget": 10.0
+  },
+  "TRrs": {
+   "controller": "multisite_q47w.run_q47",
+   "start": "GL",
+   "horizon": 10,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": "trig_rebuild",
+   "repair": "B",
+   "rule_g": true,
+   "w_scale": 1,
+   "zero_latency": false,
+   "T": {
+    "100": 49,
+    "200": 61,
+    "400": 55
+   },
+   "region_budget": 30.0
+  },
+  "TRnfrs": {
+   "controller": "multisite_q47e.run_q47",
+   "start": "GL",
+   "horizon": 10,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": "trig_rebuild",
+   "repair": "B",
+   "rule_g": true,
+   "w_scale": 1,
+   "zero_latency": false,
+   "T": {
+    "100": 49,
+    "200": 61,
+    "400": 55
+   },
+   "region_budget": 30.0,
+   "full_stage": false
+  }
+ },
+ "groups": {
+  "check": [
+   "dev-q47-m1-n100-corridor-d8-i000-L10U20H4",
+   "dev-q47-m2-n100-uniform_rgg-d8-i002-L5U10H2"
+  ],
+  "trial_short": [
+   "dev-q47-m1-n100-corridor-d8-i000-L10U20H4",
+   "dev-q47-m2-n200-holes-d8-i000-L8U12H3",
+   "dev-q47-m2-n400-gradient-d8-i001-L10U20H4"
+  ]
+ },
+ "reps": {
+  "W1Base": 1,
+  "TRnf": 1,
+  "TRb10": 1,
+  "TRrs": 1,
+  "TRnfrs": 1
+ },
+ "trial_note": "15 development trial runs + 2 paired deterministic identity checks (4 controller runs)",
+ "server": {
+  "note": "Q41 W settings unchanged: 14 pinned run CPUs, monitor CPU 0, launcher CPU 1; formal warmup 180 s, probes, fillers and steal void rules",
+  "run_cpus": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "monitor_cpu": 0,
+  "launcher_cpu": 1,
+  "warmup_s": 180,
+  "probe_every": 5,
+  "sample_s": 30,
+  "steal_pct_max": 5,
+  "steal_min_s": 0.02,
+  "max_bad_s": 900,
+  "max_bad_events": 3,
+  "foreign_cpu_percent": 10,
+  "idle_cpu_percent": 10,
+  "idle_window_s": 10,
+  "probe_unit": "dev-q41-m2-n100-holes-d12-i000-L5U10H2",
+  "probe_spread_max": 1.5,
+  "requirements": {
+   "platform": "linux",
+   "python": "3.12.",
+   "numpy": "2.3.5",
+   "scipy": "1.17.0",
+   "min_logical_cpus": 16
+  },
+  "env": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1",
+   "NUMEXPR_NUM_THREADS": "1",
+   "OPENBLAS_CORETYPE": "Haswell"
+  }
+ },
+ "probe_start": {
+  "note": "Q38/Q36 start unchanged: r0.start (B3E+ count version), A1 = A2 = 200, T = median Q25 tree calls by N, m = 100",
+  "A1": 200,
+  "A2": 200,
+  "m": 100,
+  "T_ref": {
+   "100": 3160,
+   "200": 3949,
+   "400": 3573
+  }
+ },
+ "mobility": {
+  "W1Base": [
+   "M1",
+   "M2"
+  ],
+  "TRnf": [
+   "M1",
+   "M2"
+  ],
+  "TRb10": [
+   "M1",
+   "M2"
+  ],
+  "TRrs": [
+   "M1",
+   "M2"
+  ],
+  "TRnfrs": [
+   "M1",
+   "M2"
+  ]
+ },
+ "excluded": {
+  "N": 400,
+  "family": "gauss_clusters",
+  "target_degree": 8
+ },
+ "dev": {
+  "manifest": "Q47_失稳触发重分_开发集/traces_manifest_dev.json",
+  "namespace": "bhcm-q47-dev-20261102",
+  "manifest_sha256": "04b21c07af7cee32c4ecbf2534723e5a9dc9e78525ce8fdcb3c2a93a208e5636",
+  "start_from": "/root/q47/BHCM_v10_实验/Q47_失稳触发重分_开发集/raw/srv_formal"
+ },
+ "boot_ns_dev": "bhcm-q61-dev-boot-20261108",
+ "probe_reference": "/root/q55/BHCM_v10_实验/Q55_短预算重分与多跳对比/raw/srv_dev",
+ "trig_rebuild": {
+  "frac": 0.8,
+  "ticks": 10
+ },
+ "q57_dev_raw": "Q57_延迟队列长轨迹_开发集/server_pull/all/raw/srv_dev"
+}

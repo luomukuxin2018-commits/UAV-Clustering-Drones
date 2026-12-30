@@ -1,0 +1,100 @@
+{
+ "groups": {
+  "A": {
+   "sizes": [
+    100,
+    200
+   ],
+   "processes": 14,
+   "cores": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "manifest": "manifest_q51.json",
+   "ns_seed": "bhcm-q51-static-20261103"
+  },
+  "B": {
+   "sizes": [
+    400,
+    500
+   ],
+   "processes": 12,
+   "cores": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "manifest": "manifest_q53.json",
+   "ns_seed": "bhcm-q53-static-20261104"
+  }
+ },
+ "trial_units": {
+  "A": [
+   "test-q51-n100-gradient-d8-i004-L10U20H4",
+   "test-q51-n200-corridor-d12-i002-L10U20H4"
+  ],
+  "B": [
+   "test-q53-n400-uniform_rgg-d12-i008-L8U12H3",
+   "test-q53-n500-gradient-d12-i007-L5U10H2"
+  ]
+ },
+ "budget_s": 30,
+ "read_s": [
+  1,
+  5,
+  10,
+  30
+ ],
+ "watchdog_s": 900,
+ "opponents": {
+  "J1": {
+   "n_samples": 2,
+   "selection_method": "uncapacitated_kmeans",
+   "gen_share": 0.6
+  },
+  "J2": {
+   "burst_length": 11,
+   "spanning_tree": "random",
+   "node_repeats": 1
+  },
+  "J2q21": {
+   "burst_length": 2,
+   "spanning_tree": "random",
+   "node_repeats": 2
+  },
+  "J3": {
+   "matching": "maximal",
+   "coarse_ratio": 5.0,
+   "share_init": 0.2,
+   "share_mip": 0.6
+  },
+  "J4": {
+   "grow_threshold": "target",
+   "alpha": 0.999,
+   "max_no_improve": "n",
+   "kmeanspp": true
+  }
+ },
+ "g_note": "q28run.G_PARAMS: num_trees=2, max_attempts=250"
+}

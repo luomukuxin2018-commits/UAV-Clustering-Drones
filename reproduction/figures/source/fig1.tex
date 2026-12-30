@@ -1,0 +1,69 @@
+% Overview: short labels, explicit rebuild guard, dedicated result-return lane.
+% Queue submission ends the control step, not the computation.
+\definecolor{initblue}{HTML}{175C83}
+\definecolor{maintorange}{HTML}{A24419}
+\begin{tikzpicture}[
+ text=initblue!47!black,font=\sffamily\fontsize{10}{12}\selectfont,
+ line width=.65pt,>={Stealth[length=2mm,width=1.45mm]},
+ box/.style={draw=initblue!70,fill=white,rounded corners=1mm,align=flush center,inner xsep=2mm,inner ysep=1.8mm},
+ ibox/.style={box,draw=initblue!85,fill=initblue!7,text width=39mm},
+ mbox/.style={box,text width=112mm},
+ branch/.style={box,text width=46mm,minimum height=14mm},
+ terminal/.style={rounded corners=2mm},
+ decision/.style={draw=maintorange!78,fill=maintorange!6,diamond,aspect=3.2,
+                  inner xsep=2mm,inner ysep=1.4mm,align=flush center},
+ title/.style={font=\sffamily\fontsize{11.5}{13}\selectfont\bfseries,anchor=west,fill=white,inner xsep=1mm},
+ label/.style={font=\sffamily\fontsize{9}{10.5}\selectfont,inner sep=1mm},
+ flow/.style={->,draw=initblue!65!black,shorten >=.5pt},
+ result/.style={->,draw=maintorange!90!black,dashed,line width=.75pt,shorten >=.7pt}
+]
+\draw[draw=initblue!32,fill=initblue!2,rounded corners=2mm] (0mm,4mm) rectangle (48mm,-112mm);
+\draw[draw=maintorange!32,fill=maintorange!2,rounded corners=2mm] (55mm,4mm) rectangle (200mm,-112mm);
+\node[title,text=initblue] at (2mm,4mm) {\tx{(a) Initial clustering}{(a) 初始分簇}};
+\node[title,text=maintorange] at (57mm,4mm) {\tx{(b) Maintenance at each time step}{(b) 逐时刻维护}};
+\node[ibox,terminal,minimum height=14mm] (ain) at (24mm,-10mm)
+ {\tx{Input graph $G$\\Bounds $L,U$, hop limit $H$\\Target $K$}{通信图 $G$\\规模 $L,U$，最多 $H$ 跳\\目标簇数 $K$}};
+\node[ibox,minimum height=18mm] (a1) at (24mm,-38mm)
+ {\tx{\textbf{1. Construct a starting deployment}\\Spectral cuts, then tree cuts if needed}{\textbf{1. 构造起点}\\谱排序切分与生成树回退}};
+\node[ibox,minimum height=18mm] (a2) at (24mm,-68mm)
+ {\tx{\textbf{2. Reduce total}\\\textbf{hop count}\\Local search and perturbation}{\textbf{2. 减少总跳数}\\局部搜索与随机扰动}};
+\node[ibox,terminal,minimum height=12mm] (aout) at (24mm,-99mm)
+ {\tx{Legal deployment\\if found}{合格部署\\（找到时）}};
+\draw[flow] (ain.south) -- (a1.north);
+\draw[flow] (a1.south) -- (a2.north);
+\draw[flow] (a2.south) -- (aout.north);
+\node[mbox,terminal,minimum height=9mm] (state) at (124mm,-7mm)
+ {\tx{Graph and deployment at $t$ (initially from (a))}{时刻 $t$ 的图与部署（初始部署来自 (a)）}};
+\node[mbox,fill=initblue!7,minimum height=12mm] (install) at (124mm,-24mm)
+ {\tx{Recheck available results before installation\\Update heads}{安装前复查到期结果\\更新簇头}};
+\node[decision] (busy) at (124mm,-42mm)
+ {\tx{Rebuild in progress?}{重分进行中？}};
+\node[box,terminal,text width=23mm,minimum height=9mm] (next) at (170mm,-42mm)
+ {\tx{Next time step}{下一时刻}};
+\node[decision] (trigger) at (124mm,-66mm)
+ {\tx{Persistently low\\compliance?}{合格率\\持续偏低？}};
+\draw[flow] (state.south) -- (install.north);
+\draw[flow] (install.south) -- (busy.north);
+\draw[flow] (busy.east) -- node[label,above] {\yes} (next.west);
+\draw[flow] (busy.south) -- node[label,right] {\no} (trigger.north);
+\node[branch,fill=initblue!4] (regional) at (86mm,-85mm)
+ {\tx{Handle isolated UAVs\\Submit regional repairs}{处理孤立 UAV\\划定区域并提交修复}};
+\node[branch,fill=maintorange!5] (rebuild) at (162mm,-85mm)
+ {\tx{Cancel uninstalled repairs\\Submit a short-budget rebuild}{取消未安装的修复\\提交短预算重分}};
+\coordinate (leftturn) at (86mm,-66mm);
+\coordinate (rightturn) at (162mm,-66mm);
+\draw[flow] (trigger.west) -- node[label,above] {\no} (leftturn) -- (regional.north);
+\draw[flow] (trigger.east) -- node[label,above] {\yes} (rightturn) -- (rebuild.north);
+\node[mbox,terminal,draw=maintorange!65,fill=maintorange!8,minimum height=10mm] (queue) at (124mm,-104mm)
+ {\tx{One shared computation queue\\Results become available after delay}{共用一个异步计算队列\\计算延迟后返回结果}};
+\coordinate (joinleft) at (86mm,-96mm);
+\coordinate (joinright) at (162mm,-96mm);
+\coordinate (join) at (124mm,-96mm);
+\draw[draw=initblue!65!black] (regional.south) -- (joinleft) -- (join);
+\draw[draw=initblue!65!black] (rebuild.south) -- (joinright) -- (join);
+\fill[black!70] (join) circle (.65pt);
+\draw[flow] (join) -- (queue.north);
+\draw[result] (queue.east) -- (193mm,-104mm) -- (193mm,-24mm) -- (install.east);
+\node[label,rotate=\tx{90}{0},align=flush center,text=maintorange!90!black,fill=white,inner sep=.8mm] at (196mm,-75mm)
+ {\tx{Results available}{结\\[-1pt]果\\[-1pt]可\\[-1pt]用\\[-1pt]时}};
+\end{tikzpicture}

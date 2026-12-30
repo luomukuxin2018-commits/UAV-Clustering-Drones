@@ -1,0 +1,16 @@
+% Shared TikZ styles for Figures 1, 4-1, 5-1 and 5-2. \tx{English}{中文} picks the language set by the wrapper.
+\usetikzlibrary{positioning,shapes.geometric,arrows.meta,calc,fit,backgrounds}
+\tikzset{
+  every picture/.style={font=\small, line width=0.6pt, >={Stealth[length=2.2mm,width=1.6mm]}},
+  term/.style={draw, rounded corners=7pt, minimum width=24mm, minimum height=7mm, align=flush center},
+  proc/.style={draw, tw=62mm, minimum height=8mm, align=flush center, inner sep=3pt},
+  side/.style={draw, tw=36mm, minimum height=8mm, align=flush center, inner sep=3pt},
+  dec/.style={draw, diamond, aspect=3.2, inner sep=1pt, align=flush center},
+  note/.style={draw, dashed, align=left, inner sep=4pt, font=\footnotesize},
+  stage/.style={draw, gray!70, dashed, rounded corners=4pt, inner sep=6pt},
+  slabel/.style={font=\small\bfseries, fill=white, inner sep=2pt},
+  lab/.style={font=\footnotesize, inner sep=1.5pt},
+  hl/.style={fill=gray!12}
+}
+\newcommand{\yes}{\tx{yes}{是}}
+\newcommand{\no}{\tx{no}{否}}

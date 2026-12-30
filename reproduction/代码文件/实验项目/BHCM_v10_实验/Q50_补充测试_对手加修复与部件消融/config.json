@@ -1,0 +1,291 @@
+{
+ "status": "Q50 revision 1b implementation; D1 fixed Q41 probe authorized 2026-11-03; server runs pending",
+ "start": {
+  "note": "Q38/Q36 start unchanged: r0.start (B3E+ count version), A1 = A2 = 200, T = median Q25 tree calls by N, m = 100",
+  "A1": 200,
+  "A2": 200,
+  "m": 100,
+  "T_ref": {
+   "100": 3160,
+   "200": 3949,
+   "400": 3573
+  }
+ },
+ "gamma": {
+  "M1": 4.0,
+  "M2": 0.0,
+  "M3": 0.0
+ },
+ "region_budget_s": 30.0,
+ "repair": "B",
+ "rule_g": true,
+ "t_first": 1,
+ "horizon": 10,
+ "seed_tag": "Q41",
+ "seed_rule": "controller seed = r0.seed_of(namespace, unit, 'Q41'); region seed = (seed + 7919 t + region index) mod 2147483647 (as Q38); start seed = r0.start's own (namespace, unit, 'R0'); the same in both arms",
+ "q12_constants": "Q12_确定口径复现/det_constants.json",
+ "prices_note": "q12_constants is the only unit-price file G and G+L read (path relative to BHCM_v10_实验, same form/params layout as Q12 det_constants.json); it prices every charge of repair chain B, so it sets the V install delay and also the chain's internal growth phases and stops (Z depends on it too). Both arms always use the same file; replacing it (Q42) means rerunning both arms. B3E+ price constants (Q38 calibration/b3_constants.json) are not read: chain B never calls B3E+, and the B3E+ start is a count version (A1, A2, T, m), not priced",
+ "b3_constants": null,
+ "arms": {
+  "TR": {
+   "controller": "multisite_q47.run_q47",
+   "start": "GL",
+   "horizon": 10,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": "trig_rebuild",
+   "repair": "B",
+   "rule_g": true
+  },
+  "TRF": {
+   "controller": "multisite_q47.run_q47",
+   "start": "GL",
+   "horizon": 10,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": "forced",
+   "repair": "B",
+   "rule_g": true
+  },
+  "TRnoT": {
+   "controller": "multisite_q47.run_q47",
+   "start": "GL",
+   "horizon": 10,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": null,
+   "repair": "B",
+   "rule_g": true
+  },
+  "TRnoG": {
+   "controller": "multisite_q47.run_q47",
+   "start": "GL",
+   "horizon": 10,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": "trig_rebuild",
+   "repair": "B",
+   "rule_g": false
+  },
+  "TRnoL": {
+   "controller": "multisite_q47.run_q47",
+   "start": "G",
+   "horizon": null,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": "trig_rebuild",
+   "repair": "B",
+   "rule_g": true
+  },
+  "TRnoLS": {
+   "controller": "multisite_q47.run_q47",
+   "start": "G",
+   "horizon": 10,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": "trig_rebuild",
+   "repair": "B",
+   "rule_g": true
+  },
+  "O1TR": {
+   "controller": "multisite_q47.run_q47",
+   "start": "O1",
+   "horizon": 10,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": "trig_rebuild",
+   "repair": "B",
+   "rule_g": true
+  },
+  "O1GLA": {
+   "controller": "multisite_q47.run_q47",
+   "start": "O1",
+   "horizon": 10,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": null,
+   "repair": "B",
+   "rule_g": true
+  },
+  "O1": {
+   "controller": "methods.DSWCA",
+   "start": "O1",
+   "aligned": true,
+   "maintain": true,
+   "params": {
+    "merge_f": null,
+    "small": "dissolve"
+   }
+  },
+  "R": {
+   "controller": "multisite_q44.run_q44",
+   "start": "GL",
+   "reelect_now": true,
+   "rule_g": false,
+   "repair": "R"
+  }
+ },
+ "groups": {
+  "check": [
+   "test-q50-m1-n100-gradient-d8-i001-L10U20H4",
+   "test-q50-m2-n100-holes-d12-i004-L8U12H3"
+  ],
+  "trial": [
+   "test-q50-m1-n100-gradient-d8-i001-L10U20H4",
+   "test-q50-m2-n100-holes-d12-i004-L8U12H3",
+   "test-q50-m2-n400-holes-d8-i000-L10U20H4"
+  ]
+ },
+ "reps": {
+  "TR": 2,
+  "O1": 1,
+  "O1TR": 1,
+  "O1GLA": 1,
+  "TRnoT": 1,
+  "TRnoG": 1,
+  "TRnoL": 1,
+  "TRnoLS": 1,
+  "R": 1
+ },
+ "trial_note": "8 starts and 18 W runs; 400-UAV runs through tick 100; no trial warmup/probe/filler",
+ "server": {
+  "note": "Q41 W settings unchanged: 14 pinned run CPUs, monitor CPU 0, launcher CPU 1; formal warmup 180 s, probes, fillers and steal void rules",
+  "run_cpus": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "monitor_cpu": 0,
+  "launcher_cpu": 1,
+  "warmup_s": 180,
+  "probe_every": 5,
+  "sample_s": 30,
+  "steal_pct_max": 5,
+  "steal_min_s": 0.02,
+  "max_bad_s": 900,
+  "max_bad_events": 3,
+  "foreign_cpu_percent": 10,
+  "idle_cpu_percent": 10,
+  "idle_window_s": 10,
+  "probe_unit": "dev-q41-m2-n100-holes-d12-i000-L5U10H2",
+  "probe_spread_max": 1.5,
+  "requirements": {
+   "platform": "linux",
+   "python": "3.12.",
+   "numpy": "2.3.5",
+   "scipy": "1.17.0",
+   "min_logical_cpus": 16
+  },
+  "env": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1",
+   "NUMEXPR_NUM_THREADS": "1",
+   "OPENBLAS_CORETYPE": "Haswell"
+  }
+ },
+ "trial_t_last": {
+  "test-q50-m2-n400-holes-d8-i000-L10U20H4": 100
+ },
+ "boot_ns": "bhcm-q50-boot-20261103",
+ "trig_rebuild": {
+  "frac": 0.8,
+  "ticks": 10
+ },
+ "check_frac": {
+  "forced": 1.01
+ },
+ "trial_runs": {
+  "test-q50-m1-n100-gradient-d8-i001-L10U20H4": [
+   "O1",
+   "O1",
+   "O1TR",
+   "O1GLA",
+   "TR"
+  ],
+  "test-q50-m2-n100-holes-d12-i004-L8U12H3": [
+   "O1",
+   "O1",
+   "O1TR",
+   "O1GLA",
+   "TR",
+   "TRnoT",
+   "TRnoG",
+   "TRnoL",
+   "TRnoLS",
+   "R"
+  ],
+  "test-q50-m2-n400-holes-d8-i000-L10U20H4": [
+   "O1TR",
+   "TRF",
+   "TRnoL"
+  ]
+ },
+ "probe_start": {
+  "note": "Q38/Q36 start unchanged: r0.start (B3E+ count version), A1 = A2 = 200, T = median Q25 tree calls by N, m = 100",
+  "A1": 200,
+  "A2": 200,
+  "m": 100,
+  "T_ref": {
+   "100": 3160,
+   "200": 3949,
+   "400": 3573
+  }
+ },
+ "mobility": {
+  "TR": [
+   "M1",
+   "M2"
+  ],
+  "O1": [
+   "M1",
+   "M2"
+  ],
+  "O1TR": [
+   "M1",
+   "M2"
+  ],
+  "O1GLA": [
+   "M1",
+   "M2"
+  ],
+  "TRnoT": [
+   "M2"
+  ],
+  "TRnoG": [
+   "M2"
+  ],
+  "TRnoL": [
+   "M2"
+  ],
+  "TRnoLS": [
+   "M2"
+  ],
+  "R": [
+   "M2"
+  ]
+ },
+ "excluded": {
+  "N": 400,
+  "family": "gauss_clusters",
+  "target_degree": 8
+ },
+ "trial_o1tr_cpu_limit_s": 376,
+ "formal_R_M1": {
+  "arm": "R",
+  "mobility": "M1",
+  "reps": 1,
+  "start_from_tag": "srv_formal"
+ }
+}

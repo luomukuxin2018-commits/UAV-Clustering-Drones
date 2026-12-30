@@ -1,0 +1,336 @@
+{
+  "created": "2026-10-26T11:31:29+08:00",
+  "rule": "per method: most dev instances legal with K = K* at 5 s (native); ties -> lowest mean hbar over the dev instances on which every configuration of that method is legal with K = K*; ties -> earlier in the grid",
+  "budget_s": 5.0,
+  "dev_instances": 54,
+  "chosen": {
+    "J1": {
+      "n_samples": 2,
+      "selection_method": "uncapacitated_kmeans",
+      "gen_share": 0.6
+    },
+    "J2": {
+      "burst_length": 2,
+      "spanning_tree": "random",
+      "node_repeats": 2
+    },
+    "J3": {
+      "matching": "maximal",
+      "coarse_ratio": 2.0,
+      "share_init": 0.1,
+      "share_mip": 0.8
+    },
+    "J4": {
+      "grow_threshold": "target",
+      "alpha": 0.999,
+      "max_no_improve": "n",
+      "kmeanspp": true
+    }
+  },
+  "report": {
+    "J1": {
+      "chosen": 14,
+      "common_instances": 2,
+      "table": {
+        "0": {
+          "legal_Kstar": 23,
+          "hbar_common": 1.353887399463807
+        },
+        "1": {
+          "legal_Kstar": 12,
+          "hbar_common": 1.2935656836461127
+        },
+        "2": {
+          "legal_Kstar": 29,
+          "hbar_common": 1.2117962466487935
+        },
+        "3": {
+          "legal_Kstar": 32,
+          "hbar_common": 1.2841823056300268
+        },
+        "4": {
+          "legal_Kstar": 21,
+          "hbar_common": 1.3109919571045576
+        },
+        "5": {
+          "legal_Kstar": 40,
+          "hbar_common": 1.210455764075067
+        },
+        "6": {
+          "legal_Kstar": 8,
+          "hbar_common": 1.2788203753351206
+        },
+        "7": {
+          "legal_Kstar": 3,
+          "hbar_common": 1.257372654155496
+        },
+        "8": {
+          "legal_Kstar": 12,
+          "hbar_common": 1.2024128686327078
+        },
+        "9": {
+          "legal_Kstar": 21,
+          "hbar_common": 1.3109919571045576
+        },
+        "10": {
+          "legal_Kstar": 11,
+          "hbar_common": 1.2935656836461127
+        },
+        "11": {
+          "legal_Kstar": 26,
+          "hbar_common": 1.17828418230563
+        },
+        "12": {
+          "legal_Kstar": 32,
+          "hbar_common": 1.2680965147453083
+        },
+        "13": {
+          "legal_Kstar": 19,
+          "hbar_common": 1.2747989276139409
+        },
+        "14": {
+          "legal_Kstar": 40,
+          "hbar_common": 1.2024128686327078
+        },
+        "15": {
+          "legal_Kstar": 4,
+          "hbar_common": 1.2788203753351206
+        },
+        "16": {
+          "legal_Kstar": 3,
+          "hbar_common": 1.257372654155496
+        },
+        "17": {
+          "legal_Kstar": 10,
+          "hbar_common": 1.2024128686327078
+        }
+      }
+    },
+    "J2": {
+      "chosen": 6,
+      "common_instances": 48,
+      "table": {
+        "0": {
+          "legal_Kstar": 53,
+          "hbar_common": 1.127423346741736
+        },
+        "1": {
+          "legal_Kstar": 53,
+          "hbar_common": 1.1098335083693958
+        },
+        "2": {
+          "legal_Kstar": 53,
+          "hbar_common": 1.1169570768365926
+        },
+        "3": {
+          "legal_Kstar": 53,
+          "hbar_common": 1.1381481726499778
+        },
+        "4": {
+          "legal_Kstar": 53,
+          "hbar_common": 1.156045823750793
+        },
+        "5": {
+          "legal_Kstar": 53,
+          "hbar_common": 1.1255767538409567
+        },
+        "6": {
+          "legal_Kstar": 53,
+          "hbar_common": 1.1097754868746024
+        },
+        "7": {
+          "legal_Kstar": 53,
+          "hbar_common": 1.1144874238726368
+        },
+        "8": {
+          "legal_Kstar": 53,
+          "hbar_common": 1.1388168302601958
+        },
+        "9": {
+          "legal_Kstar": 53,
+          "hbar_common": 1.1604697426370751
+        },
+        "10": {
+          "legal_Kstar": 49,
+          "hbar_common": 1.1345293311222309
+        },
+        "11": {
+          "legal_Kstar": 49,
+          "hbar_common": 1.1116460794962395
+        },
+        "12": {
+          "legal_Kstar": 49,
+          "hbar_common": 1.1207323987620175
+        },
+        "13": {
+          "legal_Kstar": 49,
+          "hbar_common": 1.1529637676781592
+        },
+        "14": {
+          "legal_Kstar": 49,
+          "hbar_common": 1.1759624376759303
+        },
+        "15": {
+          "legal_Kstar": 52,
+          "hbar_common": 1.1321281388632067
+        },
+        "16": {
+          "legal_Kstar": 52,
+          "hbar_common": 1.1129416012128013
+        },
+        "17": {
+          "legal_Kstar": 52,
+          "hbar_common": 1.1218729151089226
+        },
+        "18": {
+          "legal_Kstar": 52,
+          "hbar_common": 1.1509089633272354
+        },
+        "19": {
+          "legal_Kstar": 52,
+          "hbar_common": 1.1739938033084696
+        }
+      }
+    },
+    "J3": {
+      "chosen": 8,
+      "common_instances": 0,
+      "table": {
+        "0": {
+          "legal_Kstar": 20,
+          "hbar_common": 0.0
+        },
+        "1": {
+          "legal_Kstar": 20,
+          "hbar_common": 0.0
+        },
+        "2": {
+          "legal_Kstar": 5,
+          "hbar_common": 0.0
+        },
+        "3": {
+          "legal_Kstar": 2,
+          "hbar_common": 0.0
+        },
+        "4": {
+          "legal_Kstar": 17,
+          "hbar_common": 0.0
+        },
+        "5": {
+          "legal_Kstar": 11,
+          "hbar_common": 0.0
+        },
+        "6": {
+          "legal_Kstar": 6,
+          "hbar_common": 0.0
+        },
+        "7": {
+          "legal_Kstar": 2,
+          "hbar_common": 0.0
+        },
+        "8": {
+          "legal_Kstar": 22,
+          "hbar_common": 0.0
+        },
+        "9": {
+          "legal_Kstar": 22,
+          "hbar_common": 0.0
+        },
+        "10": {
+          "legal_Kstar": 5,
+          "hbar_common": 0.0
+        },
+        "11": {
+          "legal_Kstar": 1,
+          "hbar_common": 0.0
+        },
+        "12": {
+          "legal_Kstar": 19,
+          "hbar_common": 0.0
+        },
+        "13": {
+          "legal_Kstar": 12,
+          "hbar_common": 0.0
+        },
+        "14": {
+          "legal_Kstar": 8,
+          "hbar_common": 0.0
+        },
+        "15": {
+          "legal_Kstar": 3,
+          "hbar_common": 0.0
+        }
+      }
+    },
+    "J4": {
+      "chosen": 13,
+      "common_instances": 22,
+      "table": {
+        "0": {
+          "legal_Kstar": 42,
+          "hbar_common": 1.12861518039837
+        },
+        "1": {
+          "legal_Kstar": 45,
+          "hbar_common": 1.1269636462046897
+        },
+        "2": {
+          "legal_Kstar": 37,
+          "hbar_common": 1.1207651229714144
+        },
+        "3": {
+          "legal_Kstar": 43,
+          "hbar_common": 1.1219907028580183
+        },
+        "4": {
+          "legal_Kstar": 46,
+          "hbar_common": 1.1391998849041598
+        },
+        "5": {
+          "legal_Kstar": 48,
+          "hbar_common": 1.1337047326179566
+        },
+        "6": {
+          "legal_Kstar": 42,
+          "hbar_common": 1.1274662744917165
+        },
+        "7": {
+          "legal_Kstar": 47,
+          "hbar_common": 1.1256966193679576
+        },
+        "8": {
+          "legal_Kstar": 45,
+          "hbar_common": 1.1309331971974614
+        },
+        "9": {
+          "legal_Kstar": 52,
+          "hbar_common": 1.1304807818900269
+        },
+        "10": {
+          "legal_Kstar": 49,
+          "hbar_common": 1.132230117892073
+        },
+        "11": {
+          "legal_Kstar": 51,
+          "hbar_common": 1.1224542488572165
+        },
+        "12": {
+          "legal_Kstar": 50,
+          "hbar_common": 1.140010676294198
+        },
+        "13": {
+          "legal_Kstar": 53,
+          "hbar_common": 1.129490512241264
+        },
+        "14": {
+          "legal_Kstar": 47,
+          "hbar_common": 1.1263946795800643
+        },
+        "15": {
+          "legal_Kstar": 53,
+          "hbar_common": 1.1303805139652037
+        }
+      }
+    }
+  }
+}

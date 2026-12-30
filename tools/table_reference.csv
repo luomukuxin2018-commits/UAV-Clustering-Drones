@@ -1,0 +1,598 @@
+table,row,field,printed
+2,100,instances,300
+2,100,B3E+,300
+2,100,J1,300
+2,100,J2,299
+2,100,J3,300
+2,100,J4,300
+2,100,G,298
+2,200,instances,300
+2,200,B3E+,300
+2,200,J1,294
+2,200,J2,300
+2,200,J3,298
+2,200,J4,300
+2,200,G,300
+2,400,instances,270
+2,400,B3E+,267
+2,400,J1,223
+2,400,J2,266
+2,400,J3,266
+2,400,J4,263
+2,400,G,266
+2,500,instances,255
+2,500,B3E+,254
+2,500,J1,205
+2,500,J2,254
+2,500,J3,247
+2,500,J4,246
+2,500,G,254
+2,100,1s:B3E+,300
+2,100,1s:G,297
+2,100,1s:paired,297
+2,100,1s:deltaJ,+0.11
+2,100,1s:deltaJ:lo,-0.04
+2,100,1s:deltaJ:hi,0.29
+2,100,30s:paired,298
+2,100,30s:deltaJ,+0.32
+2,100,30s:deltaJ:lo,0.18
+2,100,30s:deltaJ:hi,0.49
+2,200,1s:B3E+,298
+2,200,1s:G,298
+2,200,1s:paired,296
+2,200,1s:deltaJ,+0.03
+2,200,1s:deltaJ:lo,-0.32
+2,200,1s:deltaJ:hi,0.39
+2,200,30s:paired,300
+2,200,30s:deltaJ,+0.98
+2,200,30s:deltaJ:lo,0.76
+2,200,30s:deltaJ:hi,1.24
+2,400,1s:B3E+,255
+2,400,1s:G,265
+2,400,1s:paired,253
+2,400,1s:deltaJ,-0.97
+2,400,1s:deltaJ:lo,-1.67
+2,400,1s:deltaJ:hi,-0.22
+2,400,30s:paired,266
+2,400,30s:deltaJ,+1.04
+2,400,30s:deltaJ:lo,0.63
+2,400,30s:deltaJ:hi,1.48
+2,500,1s:B3E+,241
+2,500,1s:G,249
+2,500,1s:paired,236
+2,500,1s:deltaJ,-2.04
+2,500,1s:deltaJ:lo,-3.11
+2,500,1s:deltaJ:hi,-1.03
+2,500,30s:paired,254
+2,500,30s:deltaJ,+0.16
+2,500,30s:deltaJ:lo,-0.46
+2,500,30s:deltaJ:hi,0.75
+3,100 All,instances,300
+3,100 All,proven,300
+3,100 All,proven_pct,100.0
+3,100 All,feasible,300
+3,100 All,gap,0.002
+3,100 All,lo,0.001
+3,100 All,hi,0.003
+3,200 All,instances,300
+3,200 All,proven,299
+3,200 All,proven_pct,99.7
+3,200 All,feasible,300
+3,200 All,gap,0.004
+3,200 All,lo,0.004
+3,200 All,hi,0.005
+3,400 L5U10H2,instances,90
+3,400 L5U10H2,proven,90
+3,400 L5U10H2,proven_pct,100.0
+3,400 L5U10H2,feasible,88
+3,400 L5U10H2,optimal,73
+3,400 L5U10H2,feasible_only,17
+3,400 L5U10H2,none_found,0
+3,400 L5U10H2,gap,0.006
+3,400 L5U10H2,lo,0.005
+3,400 L5U10H2,hi,0.009
+3,400 L8U12H3,instances,90
+3,400 L8U12H3,proven,66
+3,400 L8U12H3,proven_pct,73.3
+3,400 L8U12H3,feasible,89
+3,400 L8U12H3,optimal,4
+3,400 L8U12H3,feasible_only,6
+3,400 L8U12H3,none_found,79
+3,400 L8U12H3,gap,0.008
+3,400 L8U12H3,lo,0.006
+3,400 L8U12H3,hi,0.009
+3,400 L10U20H4,instances,90
+3,400 L10U20H4,proven,68
+3,400 L10U20H4,proven_pct,75.6
+3,400 L10U20H4,feasible,90
+3,400 L10U20H4,optimal,1
+3,400 L10U20H4,feasible_only,4
+3,400 L10U20H4,none_found,85
+3,400 L10U20H4,gap,0.011
+3,400 L10U20H4,lo,0.009
+3,400 L10U20H4,hi,0.013
+3,400 All,instances,270
+3,400 All,proven,224
+3,400 All,proven_pct,83.0
+3,400 All,feasible,267
+3,400 All,optimal,78
+3,400 All,feasible_only,27
+3,400 All,none_found,164
+3,400 All,gap,0.008
+3,400 All,lo,0.007
+3,400 All,hi,0.009
+3,500 L5U10H2,instances,85
+3,500 L5U10H2,proven,81
+3,500 L5U10H2,proven_pct,95.3
+3,500 L5U10H2,feasible,84
+3,500 L5U10H2,optimal,51
+3,500 L5U10H2,feasible_only,26
+3,500 L5U10H2,none_found,7
+3,500 L5U10H2,gap,0.008
+3,500 L5U10H2,lo,0.006
+3,500 L5U10H2,hi,0.010
+3,500 L8U12H3,instances,85
+3,500 L8U12H3,proven,50
+3,500 L8U12H3,proven_pct,58.8
+3,500 L8U12H3,feasible,85
+3,500 L8U12H3,optimal,0
+3,500 L8U12H3,feasible_only,0
+3,500 L8U12H3,none_found,85
+3,500 L8U12H3,gap,0.009
+3,500 L8U12H3,lo,0.008
+3,500 L8U12H3,hi,0.012
+3,500 L10U20H4,instances,85
+3,500 L10U20H4,proven,54
+3,500 L10U20H4,proven_pct,63.5
+3,500 L10U20H4,feasible,85
+3,500 L10U20H4,optimal,0
+3,500 L10U20H4,feasible_only,0
+3,500 L10U20H4,none_found,85
+3,500 L10U20H4,gap,0.014
+3,500 L10U20H4,lo,0.011
+3,500 L10U20H4,hi,0.019
+3,500 All,instances,255
+3,500 All,proven,185
+3,500 All,proven_pct,72.5
+3,500 All,feasible,254
+3,500 All,optimal,51
+3,500 All,feasible_only,26
+3,500 All,none_found,177
+3,500 All,gap,0.010
+3,500 All,lo,0.009
+3,500 All,hi,0.012
+4,TRrs,M1:100,99.60
+4,TRrs,M1:200,99.43
+4,TRrs,M1:400,99.59
+4,TRrs,M1:equal,99.54
+4,TRrs,M1:lo,99.34
+4,TRrs,M1:hi,99.69
+4,TRrs,M2:100,98.27
+4,TRrs,M2:200,97.51
+4,TRrs,M2:400,95.46
+4,TRrs,M2:equal,97.08
+4,TRrs,M2:lo,96.61
+4,TRrs,M2:hi,97.51
+4,TR,M1:100,99.60
+4,TR,M1:200,99.41
+4,TR,M1:400,99.59
+4,TR,M1:equal,99.53
+4,TR,M1:lo,99.32
+4,TR,M1:hi,99.69
+4,TR,M2:100,98.24
+4,TR,M2:200,97.23
+4,TR,M2:400,92.49
+4,TR,M2:equal,95.99
+4,TR,M2:lo,95.14
+4,TR,M2:hi,96.74
+4,R0,M1:100,97.80
+4,R0,M1:200,97.25
+4,R0,M1:400,97.70
+4,R0,M1:equal,97.59
+4,R0,M1:lo,97.11
+4,R0,M1:hi,98.00
+4,R0,M2:100,57.17
+4,R0,M2:200,48.77
+4,R0,M2:400,40.12
+4,R0,M2:equal,48.69
+4,R0,M2:lo,45.92
+4,R0,M2:hi,51.58
+4,R-s,M1:100,99.49
+4,R-s,M1:200,99.35
+4,R-s,M1:400,99.38
+4,R-s,M1:equal,99.41
+4,R-s,M1:lo,99.26
+4,R-s,M1:hi,99.51
+4,R-s,M2:100,98.98
+4,R-s,M2:200,98.49
+4,R-s,M2:400,98.03
+4,R-s,M2:equal,98.50
+4,R-s,M2:lo,98.10
+4,R-s,M2:hi,98.84
+4,Every 10 s,M1:100,98.61
+4,Every 10 s,M1:200,98.25
+4,Every 10 s,M1:400,98.34
+4,Every 10 s,M1:equal,98.40
+4,Every 10 s,M1:lo,98.16
+4,Every 10 s,M1:hi,98.61
+4,Every 10 s,M2:100,97.49
+4,Every 10 s,M2:200,96.37
+4,Every 10 s,M2:400,95.61
+4,Every 10 s,M2:equal,96.49
+4,Every 10 s,M2:lo,95.98
+4,Every 10 s,M2:hi,96.95
+4,Every 30 s,M1:100,98.39
+4,Every 30 s,M1:200,97.85
+4,Every 30 s,M1:400,97.78
+4,Every 30 s,M1:equal,98.01
+4,Every 30 s,M1:lo,97.72
+4,Every 30 s,M1:hi,98.26
+4,Every 30 s,M2:100,95.41
+4,Every 30 s,M2:200,93.55
+4,Every 30 s,M2:400,91.88
+4,Every 30 s,M2:equal,93.61
+4,Every 30 s,M2:lo,92.83
+4,Every 30 s,M2:hi,94.36
+4,LRc,M1:100,97.79
+4,LRc,M1:200,97.65
+4,LRc,M1:400,98.11
+4,LRc,M1:equal,97.85
+4,LRc,M1:lo,97.50
+4,LRc,M1:hi,98.17
+4,LRc,M2:100,92.44
+4,LRc,M2:200,91.74
+4,LRc,M2:400,91.44
+4,LRc,M2:equal,91.87
+4,LRc,M2:lo,91.21
+4,LRc,M2:hi,92.54
+4,"VMaSC-A, own",M1:100,89.70
+4,"VMaSC-A, own",M1:200,89.39
+4,"VMaSC-A, own",M1:400,90.03
+4,"VMaSC-A, own",M1:equal,89.71
+4,"VMaSC-A, own",M1:lo,89.03
+4,"VMaSC-A, own",M1:hi,90.37
+4,"VMaSC-A, own",M2:100,85.79
+4,"VMaSC-A, own",M2:200,85.64
+4,"VMaSC-A, own",M2:400,85.15
+4,"VMaSC-A, own",M2:equal,85.53
+4,"VMaSC-A, own",M2:lo,84.64
+4,"VMaSC-A, own",M2:hi,86.42
+4,"VMaSC-A, same",M1:100,92.72
+4,"VMaSC-A, same",M1:200,92.76
+4,"VMaSC-A, same",M1:400,93.43
+4,"VMaSC-A, same",M1:equal,92.97
+4,"VMaSC-A, same",M1:lo,92.39
+4,"VMaSC-A, same",M1:hi,93.53
+4,"VMaSC-A, same",M2:100,88.43
+4,"VMaSC-A, same",M2:200,87.81
+4,"VMaSC-A, same",M2:400,87.17
+4,"VMaSC-A, same",M2:equal,87.81
+4,"VMaSC-A, same",M2:lo,86.95
+4,"VMaSC-A, same",M2:hi,88.66
+4,"DSWCA, own",M1:100,76.83
+4,"DSWCA, own",M1:200,76.54
+4,"DSWCA, own",M1:400,78.57
+4,"DSWCA, own",M1:equal,77.32
+4,"DSWCA, own",M1:lo,75.83
+4,"DSWCA, own",M1:hi,78.80
+4,"DSWCA, own",M2:100,76.48
+4,"DSWCA, own",M2:200,76.82
+4,"DSWCA, own",M2:400,77.10
+4,"DSWCA, own",M2:equal,76.80
+4,"DSWCA, own",M2:lo,75.36
+4,"DSWCA, own",M2:hi,78.27
+4,"DSWCA, same",M1:100,79.04
+4,"DSWCA, same",M1:200,79.28
+4,"DSWCA, same",M1:400,80.52
+4,"DSWCA, same",M1:equal,79.61
+4,"DSWCA, same",M1:lo,78.09
+4,"DSWCA, same",M1:hi,81.14
+4,"DSWCA, same",M2:100,77.20
+4,"DSWCA, same",M2:200,77.39
+4,"DSWCA, same",M2:400,77.48
+4,"DSWCA, same",M2:equal,77.36
+4,"DSWCA, same",M2:lo,75.89
+4,"DSWCA, same",M2:hi,78.87
+4,"CWCA-A, own",M1:100,68.48
+4,"CWCA-A, own",M1:200,67.00
+4,"CWCA-A, own",M1:400,67.48
+4,"CWCA-A, own",M1:equal,67.65
+4,"CWCA-A, own",M1:lo,65.92
+4,"CWCA-A, own",M1:hi,69.41
+4,"CWCA-A, own",M2:100,51.23
+4,"CWCA-A, own",M2:200,51.09
+4,"CWCA-A, own",M2:400,51.30
+4,"CWCA-A, own",M2:equal,51.21
+4,"CWCA-A, own",M2:lo,49.05
+4,"CWCA-A, own",M2:hi,53.42
+4,"CWCA-A, same",M1:100,79.78
+4,"CWCA-A, same",M1:200,78.80
+4,"CWCA-A, same",M1:400,80.26
+4,"CWCA-A, same",M1:equal,79.61
+4,"CWCA-A, same",M1:lo,77.77
+4,"CWCA-A, same",M1:hi,81.44
+4,"CWCA-A, same",M2:100,58.02
+4,"CWCA-A, same",M2:200,56.32
+4,"CWCA-A, same",M2:400,55.55
+4,"CWCA-A, same",M2:equal,56.63
+4,"CWCA-A, same",M2:lo,54.29
+4,"CWCA-A, same",M2:hi,59.05
+4,"FWCA-A, own",M1:100,72.45
+4,"FWCA-A, own",M1:200,72.61
+4,"FWCA-A, own",M1:400,73.20
+4,"FWCA-A, own",M1:equal,72.75
+4,"FWCA-A, own",M1:lo,71.17
+4,"FWCA-A, own",M1:hi,74.31
+4,"FWCA-A, own",M2:100,69.87
+4,"FWCA-A, own",M2:200,71.12
+4,"FWCA-A, own",M2:400,70.54
+4,"FWCA-A, own",M2:equal,70.51
+4,"FWCA-A, own",M2:lo,68.91
+4,"FWCA-A, own",M2:hi,72.16
+4,"FWCA-A, same",M1:100,75.81
+4,"FWCA-A, same",M1:200,76.04
+4,"FWCA-A, same",M1:400,77.01
+4,"FWCA-A, same",M1:equal,76.29
+4,"FWCA-A, same",M1:lo,74.66
+4,"FWCA-A, same",M1:hi,77.90
+4,"FWCA-A, same",M2:100,71.03
+4,"FWCA-A, same",M2:200,72.07
+4,"FWCA-A, same",M2:400,71.82
+4,"FWCA-A, same",M2:equal,71.64
+4,"FWCA-A, same",M2:lo,69.99
+4,"FWCA-A, same",M2:hi,73.32
+5,TRrs,M1:sizes,99.54
+5,TRrs,M1:traces,99.54
+5,TRrs,M1:node_time,99.54
+5,TRrs,M2:sizes,97.08
+5,TRrs,M2:traces,97.14
+5,TRrs,M2:node_time,96.51
+5,TRrs,M1+M2:node_time,98.03
+5,TR,M1:sizes,99.53
+5,TR,M1:traces,99.53
+5,TR,M1:node_time,99.54
+5,TR,M2:sizes,95.99
+5,TR,M2:traces,96.11
+5,TR,M2:node_time,94.80
+5,TR,M1+M2:node_time,97.17
+5,R0,M1:sizes,97.59
+5,R0,M1:traces,97.58
+5,R0,M1:node_time,97.58
+5,R0,M2:sizes,48.69
+5,R0,M2:traces,48.98
+5,R0,M2:node_time,45.33
+5,R0,M1+M2:node_time,71.45
+5,R-s,M1:sizes,99.41
+5,R-s,M1:traces,99.41
+5,R-s,M1:node_time,99.39
+5,R-s,M2:sizes,98.50
+5,R-s,M2:traces,98.51
+5,R-s,M2:node_time,98.31
+5,R-s,M1+M2:node_time,98.85
+5,Every 10 s,M1:sizes,98.40
+5,Every 10 s,M1:traces,98.40
+5,Every 10 s,M1:node_time,98.35
+5,Every 10 s,M2:sizes,96.49
+5,Every 10 s,M2:traces,96.52
+5,Every 10 s,M2:node_time,96.12
+5,Every 10 s,M1+M2:node_time,97.24
+5,Every 30 s,M1:sizes,98.01
+5,Every 30 s,M1:traces,98.01
+5,Every 30 s,M1:node_time,97.89
+5,Every 30 s,M2:sizes,93.61
+5,Every 30 s,M2:traces,93.67
+5,Every 30 s,M2:node_time,92.92
+5,Every 30 s,M1+M2:node_time,95.40
+5,LRc,M1:sizes,97.85
+5,LRc,M1:traces,97.84
+5,LRc,M1:node_time,97.92
+5,LRc,M2:sizes,91.87
+5,LRc,M2:traces,91.88
+5,LRc,M2:node_time,91.68
+5,LRc,M1+M2:node_time,94.80
+5,"VMaSC-A, own",M1:sizes,89.71
+5,"VMaSC-A, own",M1:traces,89.69
+5,"VMaSC-A, own",M1:node_time,89.79
+5,"VMaSC-A, own",M2:sizes,85.53
+5,"VMaSC-A, own",M2:traces,85.54
+5,"VMaSC-A, own",M2:node_time,85.40
+5,"VMaSC-A, own",M1+M2:node_time,87.59
+5,"VMaSC-A, same",M1:sizes,92.97
+5,"VMaSC-A, same",M1:traces,92.96
+5,"VMaSC-A, same",M1:node_time,93.12
+5,"VMaSC-A, same",M2:sizes,87.81
+5,"VMaSC-A, same",M2:traces,87.83
+5,"VMaSC-A, same",M2:node_time,87.56
+5,"VMaSC-A, same",M1+M2:node_time,90.34
+5,"DSWCA, own",M1:sizes,77.32
+5,"DSWCA, own",M1:traces,77.27
+5,"DSWCA, own",M1:node_time,77.69
+5,"DSWCA, own",M2:sizes,76.80
+5,"DSWCA, own",M2:traces,76.79
+5,"DSWCA, own",M2:node_time,76.92
+5,"DSWCA, own",M1+M2:node_time,77.31
+5,"DSWCA, same",M1:sizes,79.61
+5,"DSWCA, same",M1:traces,79.58
+5,"DSWCA, same",M1:node_time,79.92
+5,"DSWCA, same",M2:sizes,77.36
+5,"DSWCA, same",M2:traces,77.35
+5,"DSWCA, same",M2:node_time,77.41
+5,"DSWCA, same",M1+M2:node_time,78.67
+5,"CWCA-A, own",M1:sizes,67.65
+5,"CWCA-A, own",M1:traces,67.66
+5,"CWCA-A, own",M1:node_time,67.49
+5,"CWCA-A, own",M2:sizes,51.21
+5,"CWCA-A, own",M2:traces,51.20
+5,"CWCA-A, own",M2:node_time,51.23
+5,"CWCA-A, own",M1+M2:node_time,59.36
+5,"CWCA-A, same",M1:sizes,79.61
+5,"CWCA-A, same",M1:traces,79.59
+5,"CWCA-A, same",M1:node_time,79.74
+5,"CWCA-A, same",M2:sizes,56.63
+5,"CWCA-A, same",M2:traces,56.67
+5,"CWCA-A, same",M2:node_time,56.16
+5,"CWCA-A, same",M1+M2:node_time,67.95
+5,"FWCA-A, own",M1:sizes,72.75
+5,"FWCA-A, own",M1:traces,72.74
+5,"FWCA-A, own",M1:node_time,72.91
+5,"FWCA-A, own",M2:sizes,70.51
+5,"FWCA-A, own",M2:traces,70.51
+5,"FWCA-A, own",M2:node_time,70.62
+5,"FWCA-A, own",M1+M2:node_time,71.76
+5,"FWCA-A, same",M1:sizes,76.29
+5,"FWCA-A, same",M1:traces,76.26
+5,"FWCA-A, same",M1:node_time,76.53
+5,"FWCA-A, same",M2:sizes,71.64
+5,"FWCA-A, same",M2:traces,71.63
+5,"FWCA-A, same",M2:node_time,71.78
+5,"FWCA-A, same",M1+M2:node_time,74.15
+6,M1 100,topology,0.198
+6,M1 100,head,0.049
+6,M1 100,split,0.021
+6,M1 100,region,0.006
+6,M1 100,controller,0.298
+6,M1 100,solver,2.087
+6,M1 100,total,2.385
+6,M1 200,topology,0.384
+6,M1 200,head,0.099
+6,M1 200,split,0.032
+6,M1 200,region,0.055
+6,M1 200,controller,0.619
+6,M1 200,solver,12.617
+6,M1 200,total,13.236
+6,M1 400,topology,1.024
+6,M1 400,head,0.283
+6,M1 400,split,0.090
+6,M1 400,region,0.763
+6,M1 400,controller,2.398
+6,M1 400,solver,39.871
+6,M1 400,total,42.270
+6,M2 100,topology,0.264
+6,M2 100,head,0.065
+6,M2 100,split,0.023
+6,M2 100,region,0.047
+6,M2 100,controller,0.444
+6,M2 100,solver,5.019
+6,M2 100,total,5.463
+6,M2 200,topology,0.461
+6,M2 200,head,0.138
+6,M2 200,split,0.043
+6,M2 200,region,0.565
+6,M2 200,controller,1.367
+6,M2 200,solver,49.378
+6,M2 200,total,50.745
+6,M2 400,topology,0.799
+6,M2 400,head,0.267
+6,M2 400,split,0.071
+6,M2 400,region,3.268
+6,M2 400,controller,5.134
+6,M2 400,solver,96.637
+6,M2 400,total,101.771
+7,M1 all TRrs,served,99.26
+7,M1 all TRrs,migration,0.095
+7,M1 all TRrs,solver_wall_s,13.98
+7,M1 all LRc,served,98.27
+7,M1 all LRc,migration,0.184
+7,M1 all LRc,solver_wall_s,0.67
+7,M1 all LRc,served_diff_pp,+0.99
+7,M1 all LRc,served_diff_pp_low95,0.75
+7,M1 all LRc,served_diff_pp_high95,1.23
+7,M1 all LRc,migration_diff_per_transition,-0.090
+7,M1 all LRc,migration_diff_per_transition_low95,-0.113
+7,M1 all LRc,migration_diff_per_transition_high95,-0.068
+7,M1 all VMaSC-A,served,97.41
+7,M1 all VMaSC-A,migration,0.612
+7,M1 all VMaSC-A,solver_wall_s,3.45
+7,M1 all VMaSC-A,served_diff_pp,+1.85
+7,M1 all VMaSC-A,served_diff_pp_low95,1.58
+7,M1 all VMaSC-A,served_diff_pp_high95,2.14
+7,M1 all VMaSC-A,migration_diff_per_transition,-0.518
+7,M1 all VMaSC-A,migration_diff_per_transition_low95,-0.551
+7,M1 all VMaSC-A,migration_diff_per_transition_high95,-0.485
+7,M1 all DSWCA,served,93.31
+7,M1 all DSWCA,migration,0.597
+7,M1 all DSWCA,solver_wall_s,2.69
+7,M1 all DSWCA,served_diff_pp,+5.95
+7,M1 all DSWCA,served_diff_pp_low95,5.08
+7,M1 all DSWCA,served_diff_pp_high95,6.83
+7,M1 all DSWCA,migration_diff_per_transition,-0.503
+7,M1 all DSWCA,migration_diff_per_transition_low95,-0.530
+7,M1 all DSWCA,migration_diff_per_transition_high95,-0.473
+7,M1 all CWCA-A,served,97.20
+7,M1 all CWCA-A,migration,0.243
+7,M1 all CWCA-A,solver_wall_s,0.16
+7,M1 all CWCA-A,served_diff_pp,+2.06
+7,M1 all CWCA-A,served_diff_pp_low95,1.69
+7,M1 all CWCA-A,served_diff_pp_high95,2.44
+7,M1 all CWCA-A,migration_diff_per_transition,-0.148
+7,M1 all CWCA-A,migration_diff_per_transition_low95,-0.182
+7,M1 all CWCA-A,migration_diff_per_transition_high95,-0.113
+7,M1 all FWCA-A,served,92.53
+7,M1 all FWCA-A,migration,0.543
+7,M1 all FWCA-A,solver_wall_s,19.89
+7,M1 all FWCA-A,served_diff_pp,+6.73
+7,M1 all FWCA-A,served_diff_pp_low95,5.79
+7,M1 all FWCA-A,served_diff_pp_high95,7.69
+7,M1 all FWCA-A,migration_diff_per_transition,-0.449
+7,M1 all FWCA-A,migration_diff_per_transition_low95,-0.475
+7,M1 all FWCA-A,migration_diff_per_transition_high95,-0.421
+7,M2 all TRrs,served,94.98
+7,M2 all TRrs,migration,1.022
+7,M2 all TRrs,solver_wall_s,44.26
+7,M2 all LRc,served,93.20
+7,M2 all LRc,migration,1.237
+7,M2 all LRc,solver_wall_s,0.83
+7,M2 all LRc,served_diff_pp,+1.78
+7,M2 all LRc,served_diff_pp_low95,0.98
+7,M2 all LRc,served_diff_pp_high95,2.44
+7,M2 all LRc,migration_diff_per_transition,-0.214
+7,M2 all LRc,migration_diff_per_transition_low95,-0.279
+7,M2 all LRc,migration_diff_per_transition_high95,-0.159
+7,M2 all VMaSC-A,served,72.96
+7,M2 all VMaSC-A,migration,1.022
+7,M2 all VMaSC-A,solver_wall_s,3.97
+7,M2 all VMaSC-A,served_diff_pp,+22.02
+7,M2 all VMaSC-A,served_diff_pp_low95,19.23
+7,M2 all VMaSC-A,served_diff_pp_high95,24.81
+7,M2 all VMaSC-A,migration_diff_per_transition,+0.0003
+7,M2 all VMaSC-A,migration_diff_per_transition_low95,-0.147
+7,M2 all VMaSC-A,migration_diff_per_transition_high95,0.148
+7,M2 all DSWCA,served,88.74
+7,M2 all DSWCA,migration,2.086
+7,M2 all DSWCA,solver_wall_s,3.17
+7,M2 all DSWCA,served_diff_pp,+6.24
+7,M2 all DSWCA,served_diff_pp_low95,5.28
+7,M2 all DSWCA,served_diff_pp_high95,7.14
+7,M2 all DSWCA,migration_diff_per_transition,-1.063
+7,M2 all DSWCA,migration_diff_per_transition_low95,-1.121
+7,M2 all DSWCA,migration_diff_per_transition_high95,-1.008
+7,M2 all CWCA-A,served,62.68
+7,M2 all CWCA-A,migration,0.312
+7,M2 all CWCA-A,solver_wall_s,1.02
+7,M2 all CWCA-A,served_diff_pp,+32.29
+7,M2 all CWCA-A,served_diff_pp_low95,29.53
+7,M2 all CWCA-A,served_diff_pp_high95,35.01
+7,M2 all CWCA-A,migration_diff_per_transition,+0.711
+7,M2 all CWCA-A,migration_diff_per_transition_low95,0.613
+7,M2 all CWCA-A,migration_diff_per_transition_high95,0.806
+7,M2 all FWCA-A,served,84.45
+7,M2 all FWCA-A,migration,2.019
+7,M2 all FWCA-A,solver_wall_s,21.69
+7,M2 all FWCA-A,served_diff_pp,+10.53
+7,M2 all FWCA-A,served_diff_pp_low95,9.38
+7,M2 all FWCA-A,served_diff_pp_high95,11.64
+7,M2 all FWCA-A,migration_diff_per_transition,-0.997
+7,M2 all FWCA-A,migration_diff_per_transition_low95,-1.048
+7,M2 all FWCA-A,migration_diff_per_transition_high95,-0.949
+7,M2 400 TRrs,served,91.83
+7,M2 400 TRrs,migration,1.932
+7,M2 400 TRrs,solver_wall_s,92.89
+7,M2 400 LRc,served,92.93
+7,M2 400 LRc,migration,2.329
+7,M2 400 LRc,solver_wall_s,1.54
+7,M2 400 LRc,served_diff_pp,-1.10
+7,M2 400 LRc,served_diff_pp_low95,-3.31
+7,M2 400 LRc,served_diff_pp_high95,0.65
+7,M2 400 LRc,migration_diff_per_transition,-0.397
+7,M2 400 LRc,migration_diff_per_transition_low95,-0.586
+7,M2 400 LRc,migration_diff_per_transition_high95,-0.239

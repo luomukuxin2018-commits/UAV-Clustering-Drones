@@ -1,0 +1,165 @@
+{
+  "parameters": {
+    "L": 5,
+    "U": 7,
+    "H": 2
+  },
+  "initial": [
+    {
+      "members": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "size": 6,
+      "head": 1,
+      "radius": 2,
+      "sum_hops": 6,
+      "legal": true,
+      "selected_head": 1
+    },
+    {
+      "members": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "size": 6,
+      "head": 7,
+      "radius": 2,
+      "sum_hops": 6,
+      "legal": true,
+      "selected_head": 7
+    },
+    {
+      "members": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "size": 6,
+      "head": 13,
+      "radius": 2,
+      "sum_hops": 6,
+      "legal": true,
+      "selected_head": 13
+    }
+  ],
+  "damaged": [
+    {
+      "members": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "size": 6,
+      "head": 1,
+      "radius": null,
+      "sum_hops": null,
+      "legal": false,
+      "selected_head": null
+    },
+    {
+      "members": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "size": 6,
+      "head": 7,
+      "radius": 2,
+      "sum_hops": 6,
+      "legal": true,
+      "selected_head": 7
+    },
+    {
+      "members": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "size": 6,
+      "head": 13,
+      "radius": 2,
+      "sum_hops": 6,
+      "legal": true,
+      "selected_head": 13
+    }
+  ],
+  "repaired": [
+    {
+      "members": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "size": 5,
+      "head": 1,
+      "radius": 1,
+      "sum_hops": 4,
+      "legal": true,
+      "selected_head": 1
+    },
+    {
+      "members": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "size": 7,
+      "head": 7,
+      "radius": 2,
+      "sum_hops": 8,
+      "legal": true,
+      "selected_head": 7
+    },
+    {
+      "members": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "size": 6,
+      "head": 13,
+      "radius": 2,
+      "sum_hops": 6,
+      "legal": true,
+      "selected_head": 13
+    }
+  ],
+  "failed_edge": [
+    5,
+    6
+  ],
+  "migration_count": 1,
+  "changed_UAV": 6,
+  "coordinate_invariant": true,
+  "added_radio_links": []
+}

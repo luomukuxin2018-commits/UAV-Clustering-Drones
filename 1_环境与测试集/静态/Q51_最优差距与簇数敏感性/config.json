@@ -1,0 +1,93 @@
+{
+  "ns_seed": "bhcm-q51-static-20261103",
+  "split": "test-q51",
+  "sizes": [
+    100,
+    200
+  ],
+  "families": [
+    "uniform_rgg",
+    "corridor",
+    "gradient",
+    "holes",
+    "gauss_clusters"
+  ],
+  "degrees": [
+    8,
+    12
+  ],
+  "constraints": [
+    [
+      5,
+      10,
+      2
+    ],
+    [
+      8,
+      12,
+      3
+    ],
+    [
+      10,
+      20,
+      4
+    ]
+  ],
+  "blocks": 10,
+  "max_draws": 50,
+  "radius_source": "Q25_静态分簇30秒对比确认/calibration.json",
+  "radius_sha256": "039e865114c34305960d735b91f66ed68a3e60c6db2d68be40bab14a7c313626",
+  "a4_attempts": {
+    "100": 162,
+    "200": 138
+  },
+  "budget_s": 30,
+  "read_s": [
+    1,
+    5,
+    10,
+    30
+  ],
+  "stall_tau_s": 7,
+  "j2": {
+    "burst_length": 11,
+    "spanning_tree": "random",
+    "node_repeats": 1
+  },
+  "g": {
+    "num_trees": 2
+  },
+  "exact_timeout_s": 600,
+  "trial_exact_timeout_s": 60,
+  "k_size": 200,
+  "k_offsets": [
+    -2,
+    -1,
+    1,
+    2
+  ],
+  "processes": 14,
+  "cores": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "watchdog_s": 900,
+  "bootstrap": {
+    "B": 10000,
+    "seed": 20261103,
+    "unit": "graph"
+  },
+  "hbar_reference": 0.005
+}

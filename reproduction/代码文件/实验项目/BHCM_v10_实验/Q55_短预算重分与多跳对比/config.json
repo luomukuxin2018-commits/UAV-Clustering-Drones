@@ -1,0 +1,479 @@
+{
+ "status": "Q55 plan revision 6 implementation; local checks only",
+ "start": {
+  "note": "Q38/Q36 start unchanged: r0.start (B3E+ count version), A1 = A2 = 200, T = median Q25 tree calls by N, m = 100",
+  "A1": 200,
+  "A2": 200,
+  "m": 100,
+  "T_ref": {
+   "100": 3160,
+   "200": 3949,
+   "400": 3573
+  }
+ },
+ "gamma": {
+  "M1": 4.0,
+  "M2": 0.0,
+  "M3": 0.0
+ },
+ "region_budget_s": 30.0,
+ "repair": "B",
+ "rule_g": true,
+ "t_first": 1,
+ "horizon": 10,
+ "seed_tag": "Q41",
+ "seed_rule": "controller seed = r0.seed_of(namespace, unit, 'Q41'); region seed = (seed + 7919 t + region index) mod 2147483647 (as Q38); start seed = r0.start's own (namespace, unit, 'R0'); the same in both arms",
+ "q12_constants": "Q12_确定口径复现/det_constants.json",
+ "prices_note": "q12_constants is the only unit-price file G and G+L read (path relative to BHCM_v10_实验, same form/params layout as Q12 det_constants.json); it prices every charge of repair chain B, so it sets the V install delay and also the chain's internal growth phases and stops (Z depends on it too). Both arms always use the same file; replacing it (Q42) means rerunning both arms. B3E+ price constants (Q38 calibration/b3_constants.json) are not read: chain B never calls B3E+, and the B3E+ start is a count version (A1, A2, T, m), not priced",
+ "b3_constants": null,
+ "arms": {
+  "Rf0": {
+   "controller": "multisite_q44.run_q44",
+   "start": "GL",
+   "reelect_now": true,
+   "rule_g": false,
+   "repair": "R",
+   "zero_latency": false,
+   "T": {
+    "100": 0,
+    "200": 0,
+    "400": 0
+   }
+  },
+  "Rf64": {
+   "controller": "multisite_q44.run_q44",
+   "start": "GL",
+   "reelect_now": true,
+   "rule_g": false,
+   "repair": "R",
+   "zero_latency": false,
+   "T": {
+    "100": 49,
+    "200": 61,
+    "400": 55
+   }
+  },
+  "Rf16": {
+   "controller": "multisite_q44.run_q44",
+   "start": "GL",
+   "reelect_now": true,
+   "rule_g": false,
+   "repair": "R",
+   "zero_latency": false,
+   "T": {
+    "100": 197,
+    "200": 246,
+    "400": 223
+   }
+  },
+  "Rf4": {
+   "controller": "multisite_q44.run_q44",
+   "start": "GL",
+   "reelect_now": true,
+   "rule_g": false,
+   "repair": "R",
+   "zero_latency": false,
+   "T": {
+    "100": 790,
+    "200": 987,
+    "400": 893
+   }
+  },
+  "Rs": {
+   "controller": "multisite_q44.run_q44",
+   "start": "GL",
+   "reelect_now": true,
+   "rule_g": false,
+   "repair": "R",
+   "zero_latency": false
+  },
+  "V": {
+   "controller": "vmasc.VMaSC",
+   "aligned": true,
+   "maintain": true
+  },
+  "W0": {
+   "controller": "multisite_q47w.run_q47",
+   "start": "GL",
+   "horizon": 10,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": "trig_rebuild",
+   "repair": "B",
+   "rule_g": true,
+   "w_scale": 0,
+   "zero_latency": true
+  },
+  "W1": {
+   "controller": "multisite_q47w.run_q47",
+   "start": "GL",
+   "horizon": 10,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": "trig_rebuild",
+   "repair": "B",
+   "rule_g": true,
+   "w_scale": 1,
+   "zero_latency": false
+  },
+  "W2": {
+   "controller": "multisite_q47w.run_q47",
+   "start": "GL",
+   "horizon": 10,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": "trig_rebuild",
+   "repair": "B",
+   "rule_g": true,
+   "w_scale": 2,
+   "zero_latency": false
+  },
+  "W5": {
+   "controller": "multisite_q47w.run_q47",
+   "start": "GL",
+   "horizon": 10,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": "trig_rebuild",
+   "repair": "B",
+   "rule_g": true,
+   "w_scale": 5,
+   "zero_latency": false
+  },
+  "W0F": {
+   "controller": "multisite_q47w.run_q47",
+   "start": "GL",
+   "horizon": 10,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": "forced",
+   "repair": "B",
+   "rule_g": true,
+   "w_scale": 0,
+   "zero_latency": true
+  },
+  "W5F": {
+   "controller": "multisite_q47w.run_q47",
+   "start": "GL",
+   "horizon": 10,
+   "reelect_now": true,
+   "skip_cached": true,
+   "trig": "forced",
+   "repair": "B",
+   "rule_g": true,
+   "w_scale": 5,
+   "zero_latency": false
+  }
+ },
+ "groups": {
+  "check": [
+   "dev-q47-m1-n100-corridor-d8-i000-L10U20H4",
+   "dev-q47-m2-n100-uniform_rgg-d8-i002-L5U10H2"
+  ],
+  "trial_dev": [
+   "dev-q47-m1-n100-corridor-d8-i000-L10U20H4",
+   "dev-q47-m2-n100-uniform_rgg-d8-i002-L5U10H2",
+   "dev-q47-m2-n400-gradient-d8-i001-L10U20H4"
+  ],
+  "trial_test": [
+   "test-q50-m1-n100-gradient-d8-i001-L10U20H4",
+   "test-q50-m2-n100-holes-d12-i004-L8U12H3"
+  ]
+ },
+ "reps": {
+  "Rf0": 1,
+  "Rf64": 1,
+  "Rf16": 1,
+  "Rf4": 1,
+  "Rs": 1,
+  "V": 1,
+  "W0": 1,
+  "W1": 1,
+  "W2": 1,
+  "W5": 1,
+  "W0F": 1,
+  "W5F": 1
+ },
+ "trial_note": "34 development trial runs + 4 test trial runs + 6 deterministic identity runs",
+ "server": {
+  "note": "Q41 W settings unchanged: 14 pinned run CPUs, monitor CPU 0, launcher CPU 1; formal warmup 180 s, probes, fillers and steal void rules",
+  "run_cpus": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "monitor_cpu": 0,
+  "launcher_cpu": 1,
+  "warmup_s": 180,
+  "probe_every": 5,
+  "sample_s": 30,
+  "steal_pct_max": 5,
+  "steal_min_s": 0.02,
+  "max_bad_s": 900,
+  "max_bad_events": 3,
+  "foreign_cpu_percent": 10,
+  "idle_cpu_percent": 10,
+  "idle_window_s": 10,
+  "probe_unit": "dev-q41-m2-n100-holes-d12-i000-L5U10H2",
+  "probe_spread_max": 1.5,
+  "requirements": {
+   "platform": "linux",
+   "python": "3.12.",
+   "numpy": "2.3.5",
+   "scipy": "1.17.0",
+   "min_logical_cpus": 16
+  },
+  "env": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1",
+   "NUMEXPR_NUM_THREADS": "1",
+   "OPENBLAS_CORETYPE": "Haswell"
+  }
+ },
+ "boot_ns": "bhcm-q50-boot-20261103",
+ "trig_rebuild": {
+  "frac": 0.8,
+  "ticks": 10
+ },
+ "check_frac": {
+  "forced": 1.01
+ },
+ "probe_start": {
+  "note": "Q38/Q36 start unchanged: r0.start (B3E+ count version), A1 = A2 = 200, T = median Q25 tree calls by N, m = 100",
+  "A1": 200,
+  "A2": 200,
+  "m": 100,
+  "T_ref": {
+   "100": 3160,
+   "200": 3949,
+   "400": 3573
+  }
+ },
+ "mobility": {
+  "Rf0": [
+   "M1",
+   "M2"
+  ],
+  "Rf64": [
+   "M1",
+   "M2"
+  ],
+  "Rf16": [
+   "M1",
+   "M2"
+  ],
+  "Rf4": [
+   "M1",
+   "M2"
+  ],
+  "Rs": [
+   "M1",
+   "M2"
+  ],
+  "V": [
+   "M1",
+   "M2"
+  ],
+  "W0": [
+   "M1",
+   "M2"
+  ],
+  "W1": [
+   "M1",
+   "M2"
+  ],
+  "W2": [
+   "M1",
+   "M2"
+  ],
+  "W5": [
+   "M1",
+   "M2"
+  ],
+  "W0F": [
+   "M1",
+   "M2"
+  ],
+  "W5F": [
+   "M1",
+   "M2"
+  ]
+ },
+ "excluded": {
+  "N": 400,
+  "family": "gauss_clusters",
+  "target_degree": 8
+ },
+ "start_from": "/root/q50/BHCM_v10_实验/Q50_补充测试_对手加修复与部件消融/raw/srv_formal",
+ "dev": {
+  "manifest": "Q47_失稳触发重分_开发集/traces_manifest_dev.json",
+  "namespace": "bhcm-q47-dev-20261102",
+  "manifest_sha256": "04b21c07af7cee32c4ecbf2534723e5a9dc9e78525ce8fdcb3c2a93a208e5636",
+  "start_from": "/root/q47/BHCM_v10_实验/Q47_失稳触发重分_开发集/raw/srv_formal"
+ },
+ "vmasc_grid": [
+  {
+   "max_ch": 5,
+   "max_cm": 1,
+   "merge_timer": 2,
+   "small": "none"
+  },
+  {
+   "max_ch": 5,
+   "max_cm": 1,
+   "merge_timer": 2,
+   "small": "dissolve"
+  },
+  {
+   "max_ch": 5,
+   "max_cm": 1,
+   "merge_timer": 1,
+   "small": "none"
+  },
+  {
+   "max_ch": 5,
+   "max_cm": 1,
+   "merge_timer": 1,
+   "small": "dissolve"
+  },
+  {
+   "max_ch": 5,
+   "max_cm": 1,
+   "merge_timer": 5,
+   "small": "none"
+  },
+  {
+   "max_ch": 5,
+   "max_cm": 1,
+   "merge_timer": 5,
+   "small": "dissolve"
+  },
+  {
+   "max_ch": 5,
+   "max_cm": "U-1",
+   "merge_timer": 2,
+   "small": "none"
+  },
+  {
+   "max_ch": 5,
+   "max_cm": "U-1",
+   "merge_timer": 2,
+   "small": "dissolve"
+  },
+  {
+   "max_ch": 5,
+   "max_cm": "U-1",
+   "merge_timer": 1,
+   "small": "none"
+  },
+  {
+   "max_ch": 5,
+   "max_cm": "U-1",
+   "merge_timer": 1,
+   "small": "dissolve"
+  },
+  {
+   "max_ch": 5,
+   "max_cm": "U-1",
+   "merge_timer": 5,
+   "small": "none"
+  },
+  {
+   "max_ch": 5,
+   "max_cm": "U-1",
+   "merge_timer": 5,
+   "small": "dissolve"
+  },
+  {
+   "max_ch": "U-1",
+   "max_cm": 1,
+   "merge_timer": 2,
+   "small": "none"
+  },
+  {
+   "max_ch": "U-1",
+   "max_cm": 1,
+   "merge_timer": 2,
+   "small": "dissolve"
+  },
+  {
+   "max_ch": "U-1",
+   "max_cm": 1,
+   "merge_timer": 1,
+   "small": "none"
+  },
+  {
+   "max_ch": "U-1",
+   "max_cm": 1,
+   "merge_timer": 1,
+   "small": "dissolve"
+  },
+  {
+   "max_ch": "U-1",
+   "max_cm": 1,
+   "merge_timer": 5,
+   "small": "none"
+  },
+  {
+   "max_ch": "U-1",
+   "max_cm": 1,
+   "merge_timer": 5,
+   "small": "dissolve"
+  },
+  {
+   "max_ch": "U-1",
+   "max_cm": "U-1",
+   "merge_timer": 2,
+   "small": "none"
+  },
+  {
+   "max_ch": "U-1",
+   "max_cm": "U-1",
+   "merge_timer": 2,
+   "small": "dissolve"
+  },
+  {
+   "max_ch": "U-1",
+   "max_cm": "U-1",
+   "merge_timer": 1,
+   "small": "none"
+  },
+  {
+   "max_ch": "U-1",
+   "max_cm": "U-1",
+   "merge_timer": 1,
+   "small": "dissolve"
+  },
+  {
+   "max_ch": "U-1",
+   "max_cm": "U-1",
+   "merge_timer": 5,
+   "small": "none"
+  },
+  {
+   "max_ch": "U-1",
+   "max_cm": "U-1",
+   "merge_timer": 5,
+   "small": "dissolve"
+  }
+ ],
+ "vmasc_timers": {
+  "se_timer": 2,
+  "ch_timer": 2,
+  "cm_timer": 2,
+  "iso_ch_timer": 2
+ },
+ "boot_ns_dev": "bhcm-q55-dev-boot-20261105"
+}

@@ -1,0 +1,26 @@
+{
+  "by_motion_size": {
+    "M2": {
+      "100": {
+        "sample_units": 1,
+        "sample_replays": 1,
+        "read_s": 0.18105139999534003,
+        "replay_s": 0.38407569998526014
+      },
+      "200": {
+        "sample_units": 1,
+        "sample_replays": 1,
+        "read_s": 0.28858219998073764,
+        "replay_s": 0.27636949997395277
+      },
+      "400": {
+        "sample_units": 1,
+        "sample_replays": 1,
+        "read_s": 0.5166851000103634,
+        "replay_s": 0.5641381999885198
+      }
+    }
+  },
+  "extrapolated_serial_s": 211.33206319616875,
+  "parallel": false
+}

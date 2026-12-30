@@ -1,0 +1,25 @@
+{
+  "ns_seed": "bhcm-q60-static-20261108",
+  "split": "test-q60",
+  "families": ["uniform_rgg", "corridor", "gradient", "holes", "gauss_clusters"],
+  "batches": {
+    "A": {"sizes": [400], "degrees": [8, 12], "constraints": [[5, 10, 2], [8, 12, 3], [10, 20, 4]]},
+    "B": {"sizes": [100, 200], "degrees": [5, 6], "constraints": [[5, 10, 1], [8, 12, 2], [10, 20, 3]]}
+  },
+  "blocks": 2,
+  "max_draws": 50,
+  "radius_source": "Q25_静态分簇30秒对比确认/calibration.json",
+  "radius_sha256": "039e865114c34305960d735b91f66ed68a3e60c6db2d68be40bab14a7c313626",
+  "budget_s": 30,
+  "read_s": [1, 5, 10, 30],
+  "stall_tau_s": 7,
+  "exact_timeout_s": 600,
+  "exact_read_s": [30, 60, 600],
+  "trial_exact_timeout_s": 60,
+  "processes": 12,
+  "cores": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+  "memory_stop_bytes": 27000000000,
+  "highspy_version": "1.11.0",
+  "server_root": "/root/q60",
+  "bootstrap": {"B": 10000, "namespace": "bhcm-q60-boot-20261108", "unit": "graph"}
+}

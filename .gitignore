@@ -1,0 +1,25 @@
+# Data and generated artifacts are distributed separately.
+__pycache__/
+*.py[cod]
+*.tar
+*.zip
+*.bundle
+.venv/
+venv/
+*.npz
+!reproduction/代码文件/实验项目/BHCM_v10_实验/Q25_静态分簇30秒对比确认/inputs/smoke/*.npz
+reproduction/**/server_pull/
+reproduction/**/summary/
+reproduction/**/formal/
+reproduction/**/raw/
+reproduction/**/raw_*/
+reproduction/**/closed_raw/
+reproduction/**/stress_raw/
+reproduction/figures/figures/
+reproduction/**/traces/test/
+reproduction/**/traces/dev/
+reproduction/**/inputs/test/
+1_环境与测试集/数据/**/inputs/
+1_环境与测试集/数据/**/traces/
+out/
+runs/
