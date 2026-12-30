@@ -1,12 +1,37 @@
-# Experiment archives
+# UAV swarm clustering and maintenance · Data guide · v1.0.0
 
-Use the five ZIP files, their five matching per-file checksum lists and the archive-level checksum list from the same version. The ZIP files are separate from the source checkout. Keep each archive name unchanged. The numbers identify groups of data and do not imply an execution order.
+[Release and downloads](https://github.com/luomukuxin2018-commits/UAV-Clustering-Drones/releases/tag/v1.0.0) · [Matching code](https://github.com/luomukuxin2018-commits/UAV-Clustering-Drones/tree/v1.0.0) · [中文说明](https://github.com/luomukuxin2018-commits/UAV-Clustering-Drones/blob/v1.0.0/README.zh-CN.md)
 
-## Extraction and integrity
+**Clustering and Maintenance of UAV Swarms under Two-Sided Size Bounds and a Hop Limit**  
+Xingyang Wang, Dong Yin, Jing Fu and Haoyang Li
+
+## Two ways to check the results
+
+Run the commands below from the v1.0.0 source directory, with Python 3.10 or later. The data readers use the standard library. All checks can run directly on the ZIP files.
+
+| Goal | Download command | Destination beside the source directory |
+| --- | --- | --- |
+| Check Tables 2–7 and Figure 8 | `python -I -B -X utf8 tools/download_data.py --quick` | `quick/` contains `quick-check.zip` (5.42 MiB) |
+| Check all archive members and 3,132 formal method logs | `python -I -B -X utf8 tools/download_data.py --full` | `assets/` contains the five ZIPs, five per-file manifests, this guide and the archive checksums |
+
+The quick ZIP contains 35 unchanged inputs from archives 01, 02, 04 and 05. It includes the 24 time series used for Figure 8. Archive 03 covers additional comparisons beyond the quick check. Keep the quick ZIP in a separate directory because the readers reject duplicated inputs. The source ZIP from GitHub is also separate.
+
+For the quick check, run `python -I -B -X utf8 tools/validate_tables.py --assets ../quick`. For the full set, use
+
+```sh
+python -I -B -X utf8 tools/verify_assets.py --assets ../assets
+python -I -B -X utf8 tools/validate_tables.py --assets ../assets --check-logs
+```
+
+The [source manifest for downloads](https://github.com/luomukuxin2018-commits/UAV-Clustering-Drones/blob/v1.0.0/docs/downloads.sha256) pins every release attachment, including the quick ZIP. The `SHA256SUMS` downloaded with the full set covers only the five ZIP archives, their five per-file lists and this guide. The `SHA256SUMS` at the root of the code repository covers the source files.
+
+## Optional extraction for further analysis
+
+Use `python -I -B -X utf8 tools/verify_assets.py --assets ../assets --extract all` to verify and install the full set under `reproduction/` in a working copy. The tool skips identical files and refuses to overwrite different content. For manual extraction, follow these steps.
 
 1. Choose a short checkout path. Allow room for both the downloads and extracted files, with additional space for filesystem allocation and analysis outputs. Use a filesystem and ZIP reader supporting UTF-8 names, ZIP64 and many small files. The longest relative member path is 164 characters.
-2. Verify the downloads against `SHA256SUMS`. For example, from this directory on Linux, run `sha256sum -c SHA256SUMS`.
-3. Extract all five ZIPs into the **same** `reproduction/` directory in the code checkout. Keep the Chinese directory names and their case. Do not add a directory named after each ZIP. The entries begin directly at the experiment root. The code checkout supplies analysis scripts and additional frozen configuration files. The distribution excludes the J1–J4, Greedy ReCom and J2 count implementations. Consult [the third-party notes](THIRD_PARTY.md) before planning new runs.
+2. Verify the downloads against `SHA256SUMS`. For example, from the assets directory on Linux, run `sha256sum -c SHA256SUMS`.
+3. Extract all five ZIPs into the **same** `reproduction/` directory in the code checkout. Keep the Chinese directory names and their case. Do not add a directory named after each ZIP. The entries begin directly at the experiment root. The code checkout supplies analysis scripts and additional frozen configuration files. The distribution excludes the J1–J4, Greedy ReCom and J2 count implementations. Consult [the third-party notes](https://github.com/luomukuxin2018-commits/UAV-Clustering-Drones/blob/v1.0.0/docs/THIRD_PARTY.md) before planning new runs.
 4. Verify each `<stem>.sha256` from inside `reproduction/`. Each UTF-8 line contains the lowercase SHA-256, two spaces and an unescaped relative path with forward slashes. For example, use `sha256sum -c /path/to/assets/05-r2.sha256`. Keep the original line endings and keep new timed runs separate from frozen evidence.
 
 ## Contents
@@ -19,7 +44,7 @@ Use the five ZIP files, their five matching per-file checksum lists and the arch
 | `04-r1.zip` | 2,360 | 267.1 | First-revision data, including timing, motion, long runs, obstruction, installation checks, sensitivity analysis and membership stability. |
 | `05-r2.zip` | 3,878 | 1220.0 | Second-revision six-method comparison, frozen controls, graphs, raw runs, aggregation, audit corrections and offline comparisons. |
 
-Total of 171,167 members, 3,700,811,782 downloaded bytes and 3,850,851,543 bytes of extracted file contents. Filesystem usage will be higher.
+The five ZIPs contain 171,167 members and total 3,700,811,782 bytes before extraction. The extracted contents total 3,850,851,543 bytes. Filesystem usage will be higher.
 
 ## Historical fields and sign conventions
 

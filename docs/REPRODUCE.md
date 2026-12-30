@@ -21,7 +21,14 @@ Install `highspy==1.11.0` for Q60 exact runs and Matplotlib for chart rendering.
 
 ## Recompute results from the logs
 
-Follow the [root instructions](../README.md) to install the five packages. Original scripts often write into their own directories. Use a disposable copy for those procedures. Keep a separate, untouched archive for reference.
+For the archived analysis programs, download the five full packages and extract them into the shared `reproduction/` tree. Run these commands in a working copy of the source directory.
+
+```sh
+python -I -B -X utf8 tools/download_data.py --full
+python -I -B -X utf8 tools/verify_assets.py --assets ../assets --extract all
+```
+
+The [quick ZIP](../README.md) covers the numeric checks only. Original scripts often write into their own directories. Use a disposable copy for those procedures. Keep a separate, untouched archive for reference.
 
 ```sh
 python -I -B -X utf8 scripts/aggregate_six.py --out out/recalculated

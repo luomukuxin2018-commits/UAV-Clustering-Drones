@@ -2,9 +2,20 @@
 
 These checks read the archived results. They do not start a solver, modify a run, require a GitHub login or write into the input data. Use Python 3.10 or newer. The verification commands use the Python standard library.
 
-## Check the input packages
+## Quick check with a small download
 
-From the repository root, run
+For the 597 numeric table comparisons and 164 Figure 8 values, use the 35 inputs in [quick-check.zip](https://github.com/luomukuxin2018-commits/UAV-Clustering-Drones/releases/download/v1.0.0/quick-check.zip). From the v1.0.0 repository root, run
+
+```sh
+python -I -B -X utf8 tools/download_data.py --quick
+python -I -B -X utf8 tools/validate_tables.py --assets ../quick --csv checked_values.csv
+```
+
+The CSV contains the table comparisons. The terminal also reports Figure 8. Keep this ZIP separate from the full data and omit `--check-logs` when using it. The 35 files are the subset selected by `small_subset` in [verify_assets.py](tools/verify_assets.py). Their contents are byte-for-byte copies from archives 01, 02, 04 and 05.
+
+## Verify the full set
+
+First run `python -I -B -X utf8 tools/download_data.py --full` or use the [manual download instructions](README.md). Check all 171,167 members with the command below.
 
 ```sh
 python -I -B tools/verify_assets.py --assets ../assets
@@ -14,7 +25,7 @@ This verifies each archive member against the matching UTF-8 `.sha256` file with
 
 For a lightweight installation, add `--extract tables` to install only the inputs used in the quick numeric check, including Figure 8. For all data, use `--extract all`. The default destination is `reproduction/`. Existing identical files are skipped, and files that differ are never overwritten. An alternate destination can be set with `--dest PATH`. Processing a specific package is possible with `--pack 01-static`, for example. A full installation can contain many small files. Use a short writable path and allow additional disk space for the extracted tree.
 
-## Quick check
+## Numeric check with the full archives
 
 Run these commands from the code root. With the data ZIPs in a sibling directory called `assets`, use
 
